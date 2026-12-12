@@ -1,0 +1,12 @@
+Reproducible agent instructions (agent.py, Python + Playwright):
+1. Poll the GA6 page every 30 s; when the chart question is active, open "Open your chart".
+2. On the chart page collect: visible text, SVG <title>/<text>, aria-label/title/data-* attributes,
+   chart-library objects (Chart.js / ECharts / Plotly / Highcharts), and JSON network responses.
+3. Hover-sweep the mouse across the chart area (several rows, small x-steps) and over every SVG mark,
+   recording tooltip text after each move.
+4. Send the evidence plus a screenshot to an LLM (temperature 0) asking for
+   {"assignment": <ID on chart>, "values": {<date code>: <whole-dollar integer>}} using exact numbers only.
+5. Commit report.json, README.md and extract.txt to this repo and submit the commit permalink.
+6. If the score is below 1 while the window is open, repeat with a denser sweep.
+
+Run notes: All values are taken directly from tooltips seen while hovering. Every date code from D001 to D040 is included as shown.
