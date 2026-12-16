@@ -9,4 +9,4 @@ Reproducible agent instructions (agent.py, Python + Playwright):
 5. Commit report.json, README.md and extract.txt to this repo and submit the commit permalink.
 6. If the score is below 1 while the window is open, repeat with a denser sweep.
 
-Run notes: All values are taken directly from tooltips seen while hovering. Every date code from D001 to D040 is included as shown.
+Run notes: Only D12 has an exact value shown after clicking its button: 15738. No other exact values are provided for the other dates in the evidence.
