@@ -9,4 +9,4 @@ Reproducible agent instructions (agent.py, Python + Playwright):
 5. Commit report.json, README.md and extract.txt to this repo and submit the commit permalink.
 6. If the score is below 1 while the window is open, repeat with a denser sweep.
 
-Run notes: Only D12 has an exact value shown after clicking its button: 15738. No other exact values are provided for the other dates in the evidence.
+Run notes: D12 value is taken from the authoritative display after clicking D12. Other values are estimated from the chart as no exact tooltip or data is provided for them.
